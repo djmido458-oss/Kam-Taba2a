@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.KamTaba2a" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#180B3B</item>
+        <item name="android:statusBarColor">#180B3B</item>
+        <item name="android:navigationBarColor">#100B1E</item>
+    </style>
+</resources>
